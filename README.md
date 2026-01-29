@@ -90,12 +90,12 @@ python cli.py \
 ## Sample Output
 
 Order Request:
-{'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+{'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
 
 Order Response:
 Order ID: 12345678  
 Status: FILLED  
-Executed Qty: 0.001  
+Executed Qty: 0.002
 Avg Price: 64123.21  
 
 Order Placed Successfully ✅
